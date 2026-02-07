@@ -1,4 +1,8 @@
+<img width="1920" height="1080" alt="Build a Full-Stack AI Web Solution with" src="https://github.com/user-attachments/assets/96e72214-ea6c-4a9d-9167-686d4af3b4ab" />
+
 # Firebase Todo App (Workshop)
+
+[Start Stepwik Codelab](https://stepwik.com/labs/build-a-full-stack-ai-web-solution-with-firebase-llzsjr)
 
 A simple todo app built with **HTML, CSS, JavaScript**, **Vite**, and **Firebase**. No Cloud Functions — auth, data, and AI summary all run in the browser.
 
